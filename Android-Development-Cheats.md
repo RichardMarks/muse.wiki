@@ -14,8 +14,6 @@ Uninstall from device
 
 `adb uninstall packagename` where `packagename` is like `com.companyname.appname`
 
-
-
 ### Logging
 
 Clear the logs and exit
@@ -30,3 +28,8 @@ View react native logs
 
 `adb logcat -v brief -s ReactNative:V ReactNativeJS:V`
 
+### Screenshots
+
+To take a screenshot of whatever is on the device screen and save it to your working directory as `screenshot.png`
+
+`adb shell screencap /sdcard/screenshot.png && adb pull /sdcard/screenshot.png .`
