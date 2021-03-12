@@ -33,3 +33,12 @@ View react native logs
 To take a screenshot of whatever is on the device screen and save it to your working directory as `screenshot.png`
 
 `adb shell screencap /sdcard/screenshot.png && adb pull /sdcard/screenshot.png .`
+
+### Extracting information from AAB using bundletool
+
++ Get [bundletool](https://github.com/google/bundletool/releases)
++ Put the `bundletool-all-X.Y.Z.jar` file somewhere on your path or somewhere convenient
+
+```
+java -jar bundletool-all-X.Y.Z.jar dump manifest --bundle app-release.aab --xpath /manifest/@android:versionCode
+```
