@@ -14,3 +14,10 @@ grep -L "MISSING" $(grep -rl "EXISTS" path)
 + `-r` recursively search from the given path
 
 See the [documentation for grep](https://www.man7.org/linux/man-pages/man1/grep.1.html) for more details.
+
+
+### Batch Converting WEBP images to PNG using FFMPEG
+
+```bash
+for x in ls *.webp; do ffmpeg -i "$x" "${x%.webp}.png"; done
+```
