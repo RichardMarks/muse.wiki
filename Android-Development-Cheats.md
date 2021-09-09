@@ -42,3 +42,15 @@ To take a screenshot of whatever is on the device screen and save it to your wor
 ```
 java -jar bundletool-all-X.Y.Z.jar dump manifest --bundle app-release.aab --xpath /manifest/@android:versionCode
 ```
+
+### Extracting APKs from AAB using bundletool
+
+```
+java -jar bundletool-all-X.Y.Z.jar build-apks --bundle app-release.aab --output ./app.apks --ks upload-key.keystore --ks-key-alias key-alias
+Enter keystore password: 
+
+jar xf app.apks
+```
+
+The `splits` directory will contain all of the APK files that are in the AAB.
+
