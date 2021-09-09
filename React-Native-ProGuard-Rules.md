@@ -65,3 +65,79 @@
 ### [react-native-looped-carousel](https://www.npmjs.com/package/react-native-looped-carousel)
 
 - ????
+
+### [react-native-mail](https://www.npmjs.com/package/react-native-mail)
+
+- ????
+
+### [react-native-maps](https://www.npmjs.com/package/react-native-maps)
+
+- ????
+
+### [react-native-modal](https://www.npmjs.com/package/react-native-modal)
+
+- ????
+
+### [react-native-optimized-flatlist](https://www.npmjs.com/package/react-native-optimized-flatlist)
+
+- ????
+
+### [react-native-passkit-wallet](https://www.npmjs.com/package/react-native-passkit-wallet)
+
+- ????
+
+### [react-native-pdf](https://www.npmjs.com/package/react-native-pdf)
+
+- ????
+
+### [react-native-permissions](https://www.npmjs.com/package/react-native-permissions)
+
+- ????
+
+### [react-native-rate](https://www.npmjs.com/package/react-native-rate)
+
+- ????
+
+### [react-native-rating-element](https://www.npmjs.com/package/react-native-rating-element)
+
+- ????
+
+### [react-native-reanimated](https://www.npmjs.com/package/react-native-reanimated)
+
+```
+-keep class com.facebook.react.turbomodule.** { *; }
+```
+
+### [react-native-safe-area-context](https://www.npmjs.com/package/react-native-safe-area-context)
+
+- ????
+
+### [react-native-screens](https://www.npmjs.com/package/react-native-screens)
+
+- ????
+
+### [react-native-secure-key-store](https://www.npmjs.com/package/react-native-secure-key-store)
+
+- ????
+
+### [react-native-share](https://www.npmjs.com/package/react-native-share)
+
+- ????
+
+### [react-native-snap-carousel](https://www.npmjs.com/package/react-native-snap-carousel)
+
+- ????
+
+### [react-native-status-bar-height](https://www.npmjs.com/package/react-native-status-bar-height)
+
+- ????
+
+### [react-native-svg](https://www.npmjs.com/package/react-native-svg)
+
+```
+-keep public class com.horcrux.svg.** {*;}
+```
+
+### [react-native-swipe-gestures](https://www.npmjs.com/package/react-native-swipe-gestures)
+
+- ????
