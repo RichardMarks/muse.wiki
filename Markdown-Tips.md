@@ -1,5 +1,3 @@
-# Markdown Tips
-
 ### Page breaks
 
 Markdown does not have a native feature to insert a page break into your page, which is essential when processing to PDF.
