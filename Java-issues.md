@@ -26,4 +26,6 @@ mv ./* ../
 
 ```
 
+You can go to the [Azul downloads](https://www.azul.com/downloads/?version=java-11-lts&os=macos&architecture=arm-64-bit&package=jdk)
+
 - Download the [dmg from here](https://cdn.azul.com/zulu/bin/zulu11.52.13-ca-jdk11.0.13-macosx_aarch64.dmg)
