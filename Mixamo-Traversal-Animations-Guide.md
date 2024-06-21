@@ -33,3 +33,7 @@
 1. search for "**running jump**"
 1. select running jump (fast run to jump up onto higher level) save as `Mantle.fbx`
 
+
+## Unreal Engine 5
+
+In Blender Mixamo Rootbaker, **check Transfer Rotation** so it is grey, and under **Advanced Options**, **uncheck Apply Rotation**
