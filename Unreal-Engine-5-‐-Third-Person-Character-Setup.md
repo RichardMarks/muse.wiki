@@ -67,4 +67,26 @@ In the editor for `IMC_Default` we need to configure the actual inputs that will
 
 #### Add Movement Controls
 
+1. Add an `IA_Move` **Enhanced Action Event** node to the **Event Graph**
+1. Drag off the `Triggered` execution pin of the `IA_Move` event node
+1. Add an `Add Movement Input` node to the **Event Graph**
+1. Split the `Action Value` pin of the `IA_Move` event node
+1. Connect the `Action Value X` pin to the `Scale Value` of the `Add Movement` node
+1. Add a `Get Control Rotation` node to the **Event Graph**
+1. Split the `Return Value` Rotator struct pin of the `Get Control Rotation` node
+1. Add a `Get Right Vector` node to the **Event Graph**
+1. Split the `In Rot` struct pin of the `Get Right Vector` node
+1. Connect the `Return Value X (Roll)` pin of the `Get Control Rotation` node to the `In Rot X (Roll)` pin of the `Get Right Vector` node
+1. Connect the `Return Value Z (Yaw)` pin of the `Get Control Rotation` node to the `In Rot Z (Yaw)` pin of the `Get Right Vector` node
+1. Connect the `Return Value` pin of the `Get Right Vector` node to the `World Direction` input pin of the `Add Movement Input` node
+1. Drag off the execution pin of the `Add Movement Input` node
+1. Add another `Add Movement Input` node to the **Event Graph**
+1. Connect the `Action Value Y` pin of the `IA_Move` event node to the `Scale Value` of the second `Add Movement` node
+1. Add another `Get Control Rotation` node to the **Event Graph**
+1. Split the `Return Value` Rotator struct pin of the second `Get Control Rotation` node
+1. Add a `Get Forward Vector` node to the **Event Graph**
+1. Split the `In Rot` struct pin of the `Get Forward Vector` node
+1. Connect the `Return Value Z (Yaw)` pin of the `Get Control Rotation` node to the `In Rot Z (Yaw)` pin of the `Get Forward Vector` node
+1. Connect the `Return Value` pin of the `Get Forward Vector` node to the `World Direction` input pin of the second `Add Movement Input` node
+
 #### Add Jumping Controls
