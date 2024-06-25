@@ -65,6 +65,15 @@ In the editor for `IMC_Default` we need to configure the actual inputs that will
 
 #### Add Look Controls
 
+1. Add an `IA_look` **Enhanced Action Event** node to the **Event Graph**
+1. Split the `Action Value` struct pin of the `IA_Look` event node
+1. Drag off the `Triggered` execution pin of the `IA_Look` event node
+1. Add an `Add Controller Yaw Input` node to the **Event Graph**
+1. Connect the `Action Value X` pin of the `IA_Look` event node to the `Val` pin of the `Add Controller Yaw Input` node
+1. Drag off the execution pin of the `Add Controller Yaw Input` node
+1. Add an`Add Controller Pitch Input` node to the **Event Graph**
+1. Connect the `Action Value Y` pin of the `IA_Look` event node to the `Val` pin of the `Add Controller Pitch Input` node 
+
 #### Add Movement Controls
 
 1. Add an `IA_Move` **Enhanced Action Event** node to the **Event Graph**
